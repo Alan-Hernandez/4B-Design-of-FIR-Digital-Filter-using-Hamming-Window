@@ -7,7 +7,7 @@
 PC installed with SCILAB. 
 
 # PROGRAM: 
-
+```
 clc;
 clear;
 close;
@@ -46,7 +46,7 @@ H_dB = 20 * log10(H);
 plot(w_freq, H_dB);
 xtitle('Magnitude Response', 'Normalized Frequency', 'Magnitude (dB)');
 xgrid(1);
-
+```
 # OUTPUT: 
 
 <img width="1917" height="893" alt="image" src="https://github.com/user-attachments/assets/b869d9c3-cca1-476a-91c7-e9cbc9d0ab06" />
@@ -61,6 +61,7 @@ Thus design of low pass FIR digital filter using-Hamming-Window waveforms were p
 PC installed with SCILAB. 
 
 # PROGRAM: 
+```
 clear;
 close;
 
@@ -98,7 +99,7 @@ H_dB = 20 * log10(H);
 plot(w_freq, H_dB);
 xtitle('Magnitude Response', 'Normalized Frequency', 'Magnitude (dB)');
 xgrid(1);
-
+```
 # OUTPUT: 
 
 <img width="1917" height="897" alt="image" src="https://github.com/user-attachments/assets/f49ca028-f127-4af4-9308-691384311266" />
@@ -112,7 +113,7 @@ Thus design of HIGH pass FIR digital filter using-Hamming-Window waveforms were 
 PC installed with SCILAB. 
 
 # PROGRAM: 
-
+```
 clc;
 clear;
 close;
@@ -152,7 +153,7 @@ H_dB = 20 * log10(H);
 plot(w_freq, H_dB);
 xtitle('Magnitude Response', 'Normalized Frequency', 'Magnitude (dB)');
 xgrid(1);
-
+```
 # OUTPUT: 
 
 <img width="1917" height="893" alt="image" src="https://github.com/user-attachments/assets/9435ca99-7d45-4a06-a196-ed090769fe32" />
@@ -166,7 +167,7 @@ Thus design of BAND pass FIR digital filter using-Hamming-Window waveforms were 
 PC installed with SCILAB. 
 
 # PROGRAM: 
-
+```
 clc;
 clear;
 close;
@@ -206,7 +207,7 @@ H_dB = 20 * log10(H);
 plot(w_freq, H_dB);
 xtitle('Magnitude Response', 'Normalized Frequency', 'Magnitude (dB)');
 xgrid(1);
-
+```
 # OUTPUT: 
 
 <img width="1917" height="891" alt="image" src="https://github.com/user-attachments/assets/0b04911d-5881-43e1-b640-39e216b4a39b" />
